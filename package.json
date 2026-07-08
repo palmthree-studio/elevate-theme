@@ -1,0 +1,25 @@
+{
+  "name": "elevate-theme",
+  "displayName": "Elevate Theme",
+  "description": "A stoic, dark forest-green theme built for deep focus — low glare, muted contrast, nothing but the code.",
+  "version": "1.0.1",
+  "publisher": "palmthree-studio",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/palmthree-studio/elevate-theme"
+  },
+  "keywords": ["theme", "color-theme", "dark theme", "focus", "minimal", "green"],
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Elevate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/elevate-color-theme.json"
+      }
+    ]
+  }
+}
